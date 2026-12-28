@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CROWN &amp; DAWN — Clear books for consequential decisions</title>
+<meta name="description" content="CROWN & DAWN publishes clear books for consequential decisions — money, power, business, craft. Nº 1: 90 Miles. Nº 2: The Steady Month. Hors-série Politique Nº 1: Pouvoir, image et silence. Free calculator and first chapter for readers.">
+<meta property="og:title" content="CROWN & DAWN — Clear books for consequential decisions">
+<meta property="og:description" content="One red. One collection. Twenty chapters a volume, facts checked. Nº 1 and Nº 2 out now.">
+<meta property="og:image" content="banner-gumroad.png">
+<style>
+:root{--red:#c41226;--red-deep:#9c0e1e;--black:#111;--cream:#f7f1e3;--paper:#fdfaf2;--gold:#c9a24b;--ink:#1a1a1a;--muted:#5a5548}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Georgia,"Times New Roman",serif;color:var(--ink);background:var(--paper);line-height:1.65}
+a{color:inherit}
+img{max-width:100%}
+.wrap{max-width:1140px;margin:0 auto;padding:0 1.5rem}
+.kicker{letter-spacing:.35em;font-size:.7rem;text-transform:uppercase;color:var(--red);margin-bottom:.6rem}
+h2{font-size:clamp(1.7rem,3.4vw,2.4rem);font-weight:400;letter-spacing:.06em;line-height:1.15}
+.btn{display:inline-block;background:var(--red);color:#fff;text-decoration:none;padding:.95rem 2rem;letter-spacing:.2em;font-size:.78rem;text-transform:uppercase;border:1px solid var(--red);cursor:pointer;font-family:inherit}
+.btn:hover{background:var(--red-deep)}
+.btn.ghost{background:transparent;color:var(--red)}
+.btn.ghost:hover{background:var(--red);color:#fff}
+.btn.dark{background:var(--black);border-color:var(--black);color:var(--cream)}
+.micro{font-size:.82rem;color:var(--muted);margin-top:.7rem}
+/* sticky bar */
+.topbar{position:sticky;top:0;z-index:50;background:var(--black);color:var(--cream)}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-top:.65rem;padding-bottom:.65rem}
+.wordmark{letter-spacing:.32em;font-size:.95rem;white-space:nowrap}
+.wordmark b{color:var(--gold);font-weight:400}
+nav{display:flex;gap:1.4rem;flex-wrap:wrap}
+nav a{color:var(--cream);text-decoration:none;letter-spacing:.22em;font-size:.68rem;text-transform:uppercase}
+nav a:hover{color:var(--gold)}
+.topbar .btn{padding:.55rem 1.1rem;font-size:.68rem}
+/* hero */
+.hero{background:var(--cream);border-bottom:3px solid var(--black)}
+.hero .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:3rem;align-items:center;padding-top:4rem;padding-bottom:4rem}
+.hero .mark{letter-spacing:.5em;font-size:.72rem;text-transform:uppercase;color:var(--red)}
+.hero h1{font-size:clamp(2.4rem,5.6vw,4.2rem);font-weight:400;line-height:1.05;letter-spacing:.04em;margin:.8rem 0}
+.hero h1 em{color:var(--red)}
+.hero .promise{font-size:clamp(1.05rem,2vw,1.3rem);font-style:italic;max-width:34rem}
+.hero .proofline{margin-top:1.2rem;letter-spacing:.18em;font-size:.72rem;text-transform:uppercase;color:var(--muted)}
+.hero-covers{display:flex;gap:1.2rem;justify-content:center}
+.hero-covers img{width:46%;box-shadow:0 22px 44px rgba(0,0,0,.28)}
+.hero-covers img:nth-child(2){transform:translateY(1.6rem)}
+/* capture */
+.capture{background:var(--red);color:#fff}
+.capture .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center;padding-top:2.6rem;padding-bottom:2.6rem}
+.capture h2{color:#fff}
+.capture p{margin-top:.6rem;max-width:32rem}
+.capture ul{list-style:none;margin-top:1rem}
+.capture li{padding-left:1.4rem;position:relative;margin:.35rem 0}
+.capture li:before{content:"◆";position:absolute;left:0;color:var(--gold);font-size:.7rem;top:.35rem}
+form.optin{display:flex;gap:.6rem;flex-wrap:wrap}
+form.optin input[type=email]{flex:1;min-width:220px;padding:.95rem 1rem;font-family:inherit;font-size:1rem;border:1px solid #fff;background:#fff;color:var(--ink)}
+form.optin .btn{background:var(--black);border-color:var(--black);color:var(--cream)}
+.capture .micro{color:#f3d9dc}
+/* sections */
+section.block{padding:4.2rem 0}
+.center{text-align:center}
+.intro{max-width:680px;margin:1.2rem auto 0;font-size:1.06rem}
+.books{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:2.5rem;margin-top:3rem}
+.book{background:#fff;border:1px solid #e3d9c4;border-top:4px solid var(--red);padding:2.2rem;text-align:center;box-shadow:0 12px 32px rgba(0,0,0,.06)}
+.book img{width:220px;box-shadow:0 16px 32px rgba(0,0,0,.25)}
+.book .no{margin-top:1.4rem;letter-spacing:.32em;font-size:.7rem;text-transform:uppercase;color:var(--red)}
+.book h3{font-size:1.8rem;font-weight:400;margin:.4rem 0 .2rem}
+.book .subtitle{font-style:italic;color:#444}
+.book .author{margin-top:.7rem;letter-spacing:.2em;font-size:.78rem;text-transform:uppercase}
+.book p{text-align:left;margin-top:1rem;font-size:.98rem}
+.book ul{text-align:left;margin:1rem 0 0 1.1rem;font-size:.94rem}
+.price{margin-top:1.2rem;font-size:1.05rem}
+.price s{color:var(--muted)}
+.book .cta{display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap;margin-top:1.2rem}
+/* standard / proof */
+.proof{background:var(--black);color:var(--cream)}
+.proof h2{color:var(--cream)}
+.proof .kicker{color:var(--gold)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.4rem;margin-top:2.6rem;text-align:center}
+.stats div{border:1px solid #3a3a3a;padding:1.6rem 1rem}
+.stats b{display:block;font-size:2.1rem;font-weight:400;color:var(--gold)}
+.stats span{letter-spacing:.18em;font-size:.7rem;text-transform:uppercase}
+.standard-list{list-style:none;margin-top:2.4rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem}
+.standard-list li{background:#1b1b1b;border-top:3px solid var(--red);padding:1.3rem}
+.standard-list strong{display:block;letter-spacing:.16em;text-transform:uppercase;font-size:.76rem;margin-bottom:.45rem;color:var(--gold)}
+/* collection ladder */
+.ladder{margin-top:2.6rem;border-top:1px solid #ddd2b8}
+.ladder div{display:flex;justify-content:space-between;gap:1rem;padding:1rem .2rem;border-bottom:1px solid #ddd2b8;flex-wrap:wrap}
+.ladder b{font-weight:400;letter-spacing:.08em}
+.ladder span{color:var(--muted)}
+.ladder .p{color:var(--red);letter-spacing:.1em}
+.cats{margin-top:1.8rem;display:flex;flex-wrap:wrap;gap:.7rem;justify-content:center}
+.cats span{border:1px solid var(--black);padding:.45rem 1rem;letter-spacing:.16em;font-size:.72rem;text-transform:uppercase}
+/* news */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.6rem;margin-top:2.8rem}
+.news-card{background:#fff;border:1px solid #e3d9c4;border-top:3px solid var(--black);padding:1.7rem;display:flex;flex-direction:column}
+.news-card .meta{letter-spacing:.24em;font-size:.66rem;text-transform:uppercase;color:var(--red)}
+.news-card h3{font-size:1.28rem;font-weight:400;line-height:1.3;margin:.6rem 0}
+.news-card p{font-size:.95rem;color:#333;flex:1}
+.news-card a.more{margin-top:1.1rem;letter-spacing:.2em;font-size:.72rem;text-transform:uppercase;color:var(--red);text-decoration:none}
+.news-card a.more:hover{text-decoration:underline}
+/* faq */
+.faq{max-width:760px;margin:2.4rem auto 0}
+.faq details{border-bottom:1px solid #ddd2b8;padding:1.1rem .2rem}
+.faq summary{cursor:pointer;font-size:1.05rem}
+.faq p{margin-top:.6rem;color:#333}
+/* final cta */
+.final{background:var(--red);color:#fff;text-align:center;padding:4.2rem 1.5rem}
+.final h2{color:#fff}
+.final p{max-width:600px;margin:1rem auto 0}
+.final form.optin{max-width:560px;margin:1.8rem auto 0;justify-content:center}
+.final .micro{color:#f3d9dc}
+/* footer */
+footer{background:var(--black);color:var(--cream);padding:3.4rem 0 2.4rem}
+.foot{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:2rem}
+footer h4{letter-spacing:.28em;font-size:.72rem;text-transform:uppercase;color:var(--gold);margin-bottom:.9rem;font-weight:400}
+footer a{color:var(--cream);text-decoration:none;display:block;margin:.35rem 0;font-size:.94rem}
+footer a:hover{color:var(--gold)}
+.legal{margin-top:2.6rem;padding-top:1.4rem;border-top:1px solid #333;font-size:.82rem;color:#b9b2a0;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+/* exit intent */
+#exit{position:fixed;inset:0;background:rgba(10,10,10,.72);display:none;align-items:center;justify-content:center;z-index:100;padding:1rem}
+#exit .box{background:var(--cream);max-width:520px;width:100%;padding:2.6rem;text-align:center;border-top:6px solid var(--red);position:relative}
+#exit .close{position:absolute;top:.6rem;right:.9rem;background:none;border:none;font-size:1.4rem;cursor:pointer;color:var(--muted)}
+#exit form.optin{margin-top:1.4rem;justify-content:center}
+@media(max-width:820px){.hero .wrap,.capture .wrap{grid-template-columns:1fr}nav{display:none}.hero-covers img{width:42%}}
+</style>
+</head>
+<body>
+
+<div class="topbar"><div class="wrap">
+  <div class="wordmark">CROWN <b>&amp;</b> DAWN</div>
+  <nav>
+    <a href="#books">The Books</a><a href="#standard">The Standard</a><a href="#collection">The Collection</a><a href="#news">News</a><a href="#faq">FAQ</a>
+  </nav>
+  <a class="btn" href="#free">Free chapter</a>
+</div></div>
+
+<header class="hero"><div class="wrap">
+  <div>
+    <p class="mark">Est. 2026 · One collection · One red</p>
+    <h1>Clear books for <em>consequential</em> decisions.</h1>
+    <p class="promise">Money, power, business, craft — twenty chapters a volume, facts checked, prose written to be read. One exacting volume at a time.</p>
+    <p style="margin-top:1.8rem;display:flex;gap:.7rem;flex-wrap:wrap">
+      <a class="btn" href="#books">Buy Nº 1 — out now</a>
+      <a class="btn ghost" href="#free">Get the free chapter</a>
+    </p>
+    <p class="proofline">20 chapters · 60,000+ words · Sources named · No filler</p>
+  </div>
+  <div class="hero-covers">
+    <img src="cover-90-miles.jpg" alt="Cover of 90 Miles — USA–Cuba: The Defiant Neighbor, Nº 1">
+    <img src="cover-steady-month.jpg" alt="Cover of The Steady Month, Nº 2">
+  </div>
+</div></header>
+
+<section class="capture" id="free"><div class="wrap">
+  <div>
+    <p class="kicker" style="color:var(--gold)">Free for readers</p>
+    <h2>The calculator and the first chapter. Yours today.</h2>
+    <ul>
+      <li><strong>The Steady Month calculator</strong> — your safe monthly salary from irregular income, tax reserved on arrival. Two minutes.</li>
+      <li><strong>Chapter One of Nº 1, <em>90 Miles</em>, in full</strong> — judge the writing and the sourcing before you spend anything.</li>
+      <li><strong>First access</strong> — new volumes, private editions and the Nº 2 launch, before the shops.</li>
+    </ul>
+  </div>
+  <div>
+    <!-- TODO mise en ligne : brancher le formulaire Mailjet de Gil (liste CROWN & DAWN), double opt-in, livraison immédiate des deux cadeaux. -->
+    <form class="optin" action="mailto:contact@crownanddawn.com" method="post" enctype="text/plain">
+      <input type="email" name="email" required autocomplete="email" placeholder="Your email address" aria-label="Your email address">
+      <button class="btn" type="submit">Send me both</button>
+    </form>
+    <p class="micro">One email a month. No noise, no selling your address. Unsubscribe in one click.</p>
+  </div>
+</div></section>
+
+<main>
+<section class="block" id="books"><div class="wrap center">
+  <p class="kicker">The Catalogue</p>
+  <h2>Two volumes. One promise.</h2>
+  <p class="intro">Every volume answers one question: which decision does this book make clearer? Buy on Amazon, or direct from the house on Gumroad — same price, delivered at once, and the house keeps the reader.</p>
+
+  <div class="books">
+    <article class="book">
+      <img src="cover-90-miles.jpg" alt="Cover of 90 Miles">
+      <div class="no">Nº 1 · Current Affairs &amp; History · Dated edition</div>
+      <h3>90 Miles</h3>
+      <p class="subtitle">USA–Cuba: The Defiant Neighbor</p>
+      <p class="author">Jonah Elkan</p>
+      <p>Ninety miles of water separate two countries that have spent sixty-five years refusing to understand each other. From the Bay of Pigs to the Havana strike: established facts, official statements, and the questions nobody has answered.</p>
+      <ul>
+        <li>Twenty chapters, sources named throughout</li>
+        <li>Updated 28 December 2026 — written against the news, built to outlast it</li>
+        <li>French edition on Amazon.fr; English edition direct from the house</li>
+      </ul>
+      <p class="price">Ebook <strong>$9.99</strong> · Paperback <strong>21.99</strong></p>
+      <div class="cta">
+        <a class="btn" href="https://crownanddawn.gumroad.com/l/ninety-miles">Buy direct — Gumroad</a>
+        <a class="btn ghost" href="https://www.amazon.fr/dp/B0HTX93RW7">Édition française — Amazon.fr</a>
+      </div>
+      <p class="micro">Instant delivery on Kindle. Paperback printed to order.</p>
+    </article>
+
+    <article class="book">
+      <img src="cover-steady-month.jpg" alt="Cover of The Steady Month">
+      <div class="no">Nº 2 · Money &amp; Systems · Out now</div>
+      <h3>The Steady Month</h3>
+      <p class="subtitle">A Budgeting System for Freelancers and Creators with Irregular Income</p>
+      <p class="author">Jonah Elkan</p>
+      <p>Pay yourself the same salary every month. Reserve for tax on arrival. Stop guessing on the 1st. A complete system for income that never arrives twice the same way.</p>
+      <ul>
+        <li>The steady-salary method, worked examples included</li>
+        <li>Kit edition: book + calculators + planners</li>
+        <li>For freelancers, creators, royalties, seasons</li>
+      </ul>
+      <p class="price">Ebook <strong>$9.99</strong> · Paperback <strong>$21.99</strong> · Kit <strong>$19.99</strong></p>
+      <div class="cta">
+        <a class="btn" href="https://crownanddawn.gumroad.com/l/the-steady-month">Buy direct — Gumroad</a>
+        <a class="btn ghost" href="#free">Free calculator first</a>
+      </div>
+      <p class="micro">Ebook delivered at once. Paperback and kit follow in January 2027 — list members first.</p>
+    </article>
+  </div>
+</div></section>
+
+<section class="block" id="hors-serie" style="background:var(--cream)"><div class="wrap center">
+  <p class="kicker">Hors-série Politique · Essais</p>
+  <h2>Power, examined from inside.</h2>
+  <p class="intro">Shorter than a collection volume, sharper than a memoir: the house's political essays, signed by the practitioners who lived them. One red, one black band, a gold cartouche.</p>
+  <div class="books" style="max-width:560px;margin-left:auto;margin-right:auto">
+    <article class="book">
+      <img src="cover-pouvoir.jpg" alt="Couverture de Pouvoir, image et silence">
+      <div class="no">Hors-série Politique Nº 1 · Essai · En français</div>
+      <h3>Pouvoir, image et silence</h3>
+      <p class="subtitle">Les angles morts des exécutifs</p>
+      <p class="author">Gil Viano-Lorenzi</p>
+      <p>Le pouvoir exécutif local ne se perd plus par erreur de gestion. Il se perd par angles morts : récit incohérent, silence mal borné, entourage qui filtre, oppositions mal lues. Dix chapitres, cas composites anonymisés, cinq lois du pouvoir lisible — écrit sous une mandature, pour tous ceux qui en servent une.</p>
+      <ul>
+        <li>10 chapitres · 142 pages · bibliographie</li>
+        <li>Protocoles concrets : contradicteur officiel, audits politiques</li>
+        <li>Signé par un directeur de la communication en exercice</li>
+      </ul>
+      <p class="price">Ebook <strong>€9.99</strong> · Broché <strong>€21.99</strong></p>
+      <div class="cta">
+        <a class="btn" href="https://crownanddawn.gumroad.com/l/pouvoir-image-silence">Acheter direct — Gumroad</a>
+        <a class="btn ghost" href="#free">Join the list</a>
+      </div>
+      <p class="micro">Ebook livré immédiatement. Broché en janvier 2027.</p>
+    </article>
+  </div>
+</div></section>
+
+<section class="block" id="fiction" style="background:var(--black);color:var(--cream)"><div class="wrap center">
+  <p class="kicker" style="color:var(--gold)">The Sister Collection · Fiction</p>
+  <h2 style="color:var(--cream)">DAWN &amp; DUSK — novels for the hours decisions cannot reach.</h2>
+  <p class="intro">The main collection clarifies decisions. Its sister collection tells the truth another way: through lives. Same house, same exacting standard, the red inverted — black cover, red band, gold diamond. Fiction Nº 1 already exists.</p>
+  <div class="books" style="max-width:560px;margin-left:auto;margin-right:auto">
+    <article class="book" style="background:#1b1b1b;border-color:#3a3a3a;border-top:4px solid var(--gold);color:var(--cream)">
+      <img src="cover-ames-brisees.jpg" alt="Couverture de L'Art des âmes brisées">
+      <div class="no" style="color:var(--gold)">Fiction Nº 1 · Roman · En français</div>
+      <h3>L'Art des âmes brisées</h3>
+      <p class="subtitle" style="color:#d8d0ba">Quand tout s'effondre, que reste-t-il de nous ?</p>
+      <p class="author">Jonah Elkan</p>
+      <p>Paul Valance believed he had his life under control — a fragile home, a profession ruled by appearances, old wounds carefully buried. Then his broken body delivers an ultimatum, and everything gives way. A novel of invisible fractures, and of the rebirth that sometimes requires getting lost.</p>
+      <ul>
+        <li>Published November 2024 · 250 pages</li>
+        <li>The founding novel of the DAWN &amp; DUSK collection</li>
+        <li>French edition; English edition in preparation</li>
+      </ul>
+      <p class="price">Ebook <strong>€9.99</strong> direct · Kindle <strong>€2.99</strong> · Paperback <strong>€14.77</strong></p>
+      <div class="cta">
+        <a class="btn" href="https://crownanddawn.gumroad.com/l/l-art-des-ames-brisees">Acheter direct — Gumroad</a>
+        <a class="btn ghost" href="https://www.amazon.fr/dp/B0DP9DFKS9" style="color:var(--gold);border-color:var(--gold)">Amazon.fr</a>
+      </div>
+      <p class="micro" style="color:#b9b2a0">List members hear first about the English edition and Fiction Nº 2.</p>
+    </article>
+  </div>
+</div></section>
+
+<section class="block proof" id="standard"><div class="wrap center">
+  <p class="kicker">The Standard</p>
+  <h2>Nothing leaves unfinished.</h2>
+  <div class="stats">
+    <div><b>20</b><span>Chapters a volume</span></div>
+    <div><b>60,000+</b><span>Words, no filler</span></div>
+    <div><b>5</b><span>Reading-council checks</span></div>
+    <div><b>1</b><span>Signature red</span></div>
+  </div>
+  <ul class="standard-list" style="text-align:left">
+    <li><strong>Checked facts</strong>Claims sourced, figures verified, uncertainty named as uncertainty.</li>
+    <li><strong>Human prose</strong>Written to the standard of the great publishing houses. Read aloud before it ships.</li>
+    <li><strong>Reading council</strong>Editor, facts, style, reader, law. Corrections applied, not noted.</li>
+    <li><strong>Built to complete</strong>One format, one red, a number on the spine. A shelf, not a pile.</li>
+  </ul>
+  <p style="margin-top:2.2rem"><a class="btn" href="#free">Judge it free — chapter one</a></p>
+</div></section>
+
+<section class="block" id="collection"><div class="wrap center">
+  <p class="kicker">The Collection</p>
+  <h2>Start with one. Complete the shelf.</h2>
+  <p class="intro">Each volume stands alone. Together they form a working library — and every step up the ladder is priced to be an easy yes.</p>
+  <div class="ladder" style="text-align:left">
+    <div><b>Free for readers</b><span>Calculator + first chapter, by email</span><span class="p">0</span></div>
+    <div><b>The book</b><span>Ebook or paperback, on Amazon</span><span class="p">9.99 / 21.99</span></div>
+    <div><b>The kit</b><span>Book + calculators + planners, on Gumroad</span><span class="p">19.99</span></div>
+    <div><b>Category pack</b><span>3–5 volumes of one category + tools</span><span class="p">49–79</span></div>
+    <div><b>The complete collection</b><span>Every volume + tools, updates included</span><span class="p">149</span></div>
+    <div><b>Private editions</b><span>Numbered, limited, for list members first</span><span class="p">349</span></div>
+  </div>
+  <div class="cats">
+    <span>Money &amp; Systems</span><span>Current Affairs &amp; History</span><span>Business &amp; Automation</span><span>Career &amp; Influence</span><span>Creativity &amp; Craft</span><span>Life &amp; Order</span><span>Private Editions</span>
+  </div>
+  <p style="margin-top:2.2rem"><a class="btn dark" href="#free">Join the list — first access</a></p>
+</div></section>
+
+<section class="block" id="news" style="background:var(--cream)"><div class="wrap">
+  <div class="center">
+    <p class="kicker">News from the House</p>
+    <h2>The collection, as it is built.</h2>
+    <p class="intro">Launches, method, and the reasoning behind each volume. Short, dated, and always ending in something you can use.</p>
+  </div>
+  <div class="news-grid">
+    <article class="news-card"><p class="meta">28 Dec 2026 · Current Affairs</p><h3>Nº 1 is out: 90 Miles — the Defiant Neighbor</h3><p>Ninety miles of water, sixty-five years of refusal. A dated volume written against the news and built to outlast it — French edition on sale now.</p><a class="more" href="actualites/01-n1-90-miles-out-now.md">Read the note →</a></article>
+    <article class="news-card"><p class="meta">28 Dec 2026 · The House</p><h3>One red. One collection. Built to be completed.</h3><p>Why every volume wears the same signature red, the same black band, the same enormous number — and why a shelf should look like a contract.</p><a class="more" href="actualites/02-one-red-one-collection.md">Read the note →</a></article>
+    <article class="news-card"><p class="meta">28 Dec 2026 · The Standard</p><h3>The twenty-chapter standard</h3><p>Twenty chapters, 60,000+ words, a five-reader council, corrections applied. The discipline behind every volume, explained.</p><a class="more" href="actualites/03-the-twenty-chapter-standard.md">Read the note →</a></article>
+    <article class="news-card"><p class="meta">28 Dec 2026 · Money &amp; Systems</p><h3>Nº 2 arrives in January: The Steady Month</h3><p>Freelancers do not have an income problem, they have a rhythm problem. The steady-salary system, and the free calculator that starts it.</p><a class="more" href="actualites/04-n2-the-steady-month-january.md">Read the note →</a></article>
+    <article class="news-card"><p class="meta">28 Dec 2026 · The House</p><h3>Clear books for consequential decisions</h3><p>One sentence the house can be judged by, printed on every cover. What clarity means here — and what it refuses.</p><a class="more" href="actualites/05-clear-books-for-consequential-decisions.md">Read the note →</a></article>
+    <article class="news-card"><p class="meta">28 Dec 2026 · Readers</p><h3>Free: the calculator and the first chapter</h3><p>Two gifts, no noise attached. Your steady salary figure in two minutes, and Chapter One of Nº 1 in full.</p><a class="more" href="actualites/06-free-calculator-and-first-chapter.md">Read the note →</a></article>
+    <article class="news-card"><p class="meta">28 Dec 2026 · Fiction</p><h3>DAWN &amp; DUSK: the house opens its fiction shelf</h3><p>A sister collection for novels, black where the main collection is red. Fiction Nº 1, <em>L'Art des âmes brisées</em> by Jonah Elkan, has been waiting since 2024.</p><a class="more" href="actualites/07-dawn-and-dusk-fiction.md">Read the note →</a></article>
+    <article class="news-card"><p class="meta">28 Dec 2026 · Hors-série Politique</p><h3>Hors-série Nº 1: Pouvoir, image et silence</h3><p>Power is lost through blind spots, not management error. A serving director of communications signs the house's first political essay — ten chapters, five laws of legible power.</p><a class="more" href="actualites/08-hors-serie-politique-pouvoir.md">Read the note →</a></article>
+  </div>
+  <p class="center" style="margin-top:2.4rem"><a class="btn" href="#free">Get both free gifts</a></p>
+</div></section>
+
+<section class="block" id="faq"><div class="wrap center">
+  <p class="kicker">Questions</p>
+  <h2>Before you ask.</h2>
+  <div class="faq" style="text-align:left">
+    <details><summary>Where do I buy the books?</summary><p>Direct from the house on Gumroad, delivered immediately, or on Amazon (Kindle instant delivery, paperback printed to order). Nº 1, Nº 2, Fiction Nº 1 and Hors-série Politique Nº 1 are all on sale now; paperbacks follow in January 2027.</p></details>
+    <details><summary>What exactly is free?</summary><p>The Steady Month calculator and the complete first chapter of Nº 1, delivered by email when you join the list. No card, no trial, no catch.</p></details>
+    <details><summary>How often will you email me?</summary><p>Once a month: new volumes, a free chapter, private editions first. Unsubscribe in one click, forever.</p></details>
+    <details><summary>Which languages?</summary><p>English is the house language; major volumes also appear in French. Nº 1 exists in both, French first.</p></details>
+    <details><summary>Refunds?</summary><p>Amazon purchases follow Amazon policy. Gumroad kits carry a 30-day, no-questions refund — write to <a href="mailto:contact@crownanddawn.com">contact@crownanddawn.com</a>.</p></details>
+    <details><summary>Press and partnerships?</summary><p>Review copies, interviews and rights: <a href="mailto:contact@crownanddawn.com">contact@crownanddawn.com</a>. We answer within two working days.</p></details>
+  </div>
+</div></section>
+</main>
+
+<section class="final">
+  <p class="kicker" style="color:var(--gold)">Begin the shelf</p>
+  <h2>One decision at a time.<br>Start with a free chapter.</h2>
+  <p>Join the readers who hear each new volume first — and take the calculator and Chapter One with you today.</p>
+  <form class="optin" action="mailto:contact@crownanddawn.com" method="post" enctype="text/plain">
+    <input type="email" name="email" required autocomplete="email" placeholder="Your email address" aria-label="Your email address">
+    <button class="btn dark" type="submit">Send me both</button>
+  </form>
+  <p class="micro">One email a month. No noise. Unsubscribe anytime.</p>
+</section>
+
+<footer><div class="wrap">
+  <div class="foot">
+    <div><h4>CROWN &amp; DAWN</h4><p style="font-size:.94rem">Clear books for consequential decisions.<br>One red. One collection.</p></div>
+    <div><h4>The Books</h4><a href="https://crownanddawn.gumroad.com/l/ninety-miles">Nº 1 — 90 Miles</a><a href="https://crownanddawn.gumroad.com/l/the-steady-month">Nº 2 — The Steady Month</a><a href="https://crownanddawn.gumroad.com/l/pouvoir-image-silence">Hors-série — Pouvoir, image et silence</a><a href="https://crownanddawn.gumroad.com/l/l-art-des-ames-brisees">Fiction Nº 1 — L'Art des âmes brisées</a><a href="#free">Free chapter</a></div>
+    <div><h4>The House</h4><a href="#standard">The Standard</a><a href="#news">News</a><a href="#faq">FAQ</a><a href="mailto:contact@crownanddawn.com">Press &amp; rights</a></div>
+    <div><h4>Follow</h4><a href="https://www.instagram.com/crownanddawn">Instagram @crownanddawn</a><a href="https://www.youtube.com/@crownanddawn">YouTube</a><a href="https://x.com/crownanddawn">X</a><a href="mailto:contact@crownanddawn.com">contact@crownanddawn.com</a></div>
+  </div>
+  <div class="legal"><span>© 2026 CROWN &amp; DAWN. All rights reserved.</span><span>Privacy · Terms · One email a month, unsubscribe anytime.</span></div>
+</div></footer>
+
+<div id="exit" role="dialog" aria-label="Free chapter offer"><div class="box">
+  <button class="close" onclick="document.getElementById('exit').style.display='none'" aria-label="Close">×</button>
+  <p class="kicker">Before you go</p>
+  <h2>Take Chapter One with you.</h2>
+  <p style="margin-top:.7rem">The complete first chapter of <em>90 Miles</em> and the Steady Month calculator — free, by email, in one minute.</p>
+  <form class="optin" action="mailto:contact@crownanddawn.com" method="post" enctype="text/plain">
+    <input type="email" name="email" required autocomplete="email" placeholder="Your email address" aria-label="Your email address">
+    <button class="btn" type="submit">Send me both</button>
+  </form>
+  <p class="micro">One email a month. No noise.</p>
+</div></div>
+<script>
+(function(){var shown=false;document.addEventListener('mouseout',function(e){if(!shown&&!e.relatedTarget&&e.clientY<8){shown=true;document.getElementById('exit').style.display='flex';}});})();
+</script>
+</body>
+</html>
