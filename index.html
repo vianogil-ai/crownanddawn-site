@@ -425,7 +425,7 @@ nav .lang-mobile{display:none}
     </ul>
   </div>
   <div>
-    <!-- Capture: Gumroad free product collects the email and delivers immediately. Mailjet embedded form to swap in once Gil provides the form URL/list ID from his Mailjet account; no credentials in page. -->
+    <!-- Capture: Gumroad free product collects the email and delivers immediately. Contact form below posts natively to Google Forms (no Mailjet); responses kept in Google Forms / Sheets register. -->
     <p><a class="btn" href="https://crownanddawn.gumroad.com/l/steady-month-calculator-free" data-en="Get the free calculator now" data-fr="Recevoir le calculateur gratuit">Get the free calculator now</a></p>
     <p class="micro" data-en="Delivered by Gumroad, straight away. Your email also brings the first chapter of 90 Miles and news of new books — one email a month at most." data-fr="Envoyé par Gumroad, tout de suite. Votre e-mail vous apporte aussi le premier chapitre de 90 milles et les parutions — un e-mail par mois au maximum.">Delivered by Gumroad, straight away. Your email also brings the first chapter of 90 Miles and news of new books — one email a month at most.</p>
     <p class="micro" data-en="One email a month at most. You can unsubscribe whenever you like." data-fr="Un e-mail par mois au maximum. Désinscription quand vous voulez.">One email a month at most. You can unsubscribe whenever you like.</p>
@@ -615,12 +615,22 @@ nav .lang-mobile{display:none}
 <section class="block" id="contact"><div class="wrap center">
 <p class="mark" data-en="Contact" data-fr="Contact">Contact</p><h2 data-en="Write to us" data-fr="Écrivez-nous">Write to us</h2>
 <p class="promise" data-en="A question about a book, an order, or anything else. We read every message." data-fr="Une question sur un livre, une commande ou autre chose. Nous lisons chaque message.">A question about a book, an order, or anything else. We read every message.</p>
-<p style="margin-top:1rem"><a class="btn" href="mailto:contact@crownanddawn.com">contact@crownanddawn.com</a></p>
-<form action="mailto:contact@crownanddawn.com" method="post" enctype="text/plain" style="max-width:520px;margin:1.5rem auto;text-align:left">
-<label><span data-en="Your name" data-fr="Votre nom">Your name</span><br><input name="name" required style="width:100%;padding:.7rem;margin:.3rem 0 1rem"></label>
-<label><span data-en="Your email" data-fr="Votre e-mail">Your email</span><br><input type="email" name="email" required style="width:100%;padding:.7rem;margin:.3rem 0 1rem"></label>
-<label><span data-en="Your message" data-fr="Votre message">Your message</span><br><textarea name="message" rows="5" required style="width:100%;padding:.7rem;margin:.3rem 0 1rem"></textarea></label>
-<button class="btn" type="submit" data-en="Send" data-fr="Envoyer">Send</button></form>
+<form id="cd-contact" action="https://docs.google.com/forms/d/e/1FAIpQLSfrcvJCJwHNlTSDlOYg_a1o1aA6IktVe5lFDQ1mU3nN7mO24A/formResponse" method="post" target="cd-contact-frame" style="max-width:520px;margin:1.5rem auto;text-align:left">
+<label><span data-en="Your name" data-fr="Votre nom">Your name</span><br><input name="entry.1654069397" autocomplete="name" required style="width:100%;padding:.8rem;margin:.3rem 0 1rem;background:#fff;color:#111;border:1px solid #999;font-family:inherit;font-size:1rem"></label>
+<label><span data-en="Your email" data-fr="Votre e-mail">Your email</span><br><input type="email" name="entry.1238819962" autocomplete="email" required style="width:100%;padding:.8rem;margin:.3rem 0 1rem;background:#fff;color:#111;border:1px solid #999;font-family:inherit;font-size:1rem"></label>
+<label><span data-en="Your message" data-fr="Votre message">Your message</span><br><textarea name="entry.186452496" rows="5" required style="width:100%;padding:.8rem;margin:.3rem 0 1rem;background:#fff;color:#111;border:1px solid #999;font-family:inherit;font-size:1rem"></textarea></label>
+<label style="display:flex;gap:.6rem;align-items:flex-start;margin:0 0 1rem;cursor:pointer"><input type="checkbox" name="entry.1192625970" value="Yes, tell me about new books / Oui, prévenez-moi des parutions" style="margin-top:.25rem;width:1.1rem;height:1.1rem"><span data-en="Tell me when a new book comes out. One email a month at most." data-fr="Prévenez-moi quand un livre paraît. Un e-mail par mois au maximum.">Tell me when a new book comes out. One email a month at most.</span></label>
+<input type="hidden" name="entry.94966168" id="cd-contact-lang" value="English">
+<input type="hidden" name="entry.147322653" value="crownanddawn.com/contact">
+<button class="btn" type="submit" id="cd-contact-send" data-en="Send" data-fr="Envoyer">Send</button>
+<p class="micro" style="margin-top:.8rem" data-en="We reply within two working days. Your email is kept only to answer you, and to send book news if you ticked the box." data-fr="Nous répondons sous deux jours ouvrés. Votre e-mail sert uniquement à vous répondre, et à vous prévenir des parutions si vous avez coché la case.">We reply within two working days. Your email is kept only to answer you, and to send book news if you ticked the box.</p>
+<p id="cd-contact-ok" role="status" style="display:none;margin-top:1rem;font-weight:bold"><span data-en="Thank you. Your message is on its way — we reply within two working days." data-fr="Merci. Votre message est parti — nous répondons sous deux jours ouvrés.">Thank you. Your message is on its way — we reply within two working days.</span></p>
+</form>
+<iframe name="cd-contact-frame" title="Contact form" style="display:none;width:0;height:0;border:0" aria-hidden="true"></iframe>
+<p class="micro"><span data-en="Prefer email? Write to" data-fr="Vous préférez l’e-mail ? Écrivez à">Prefer email? Write to</span> <a href="mailto:contact@crownanddawn.com">contact@crownanddawn.com</a></p>
+<script>
+(function(){var f=document.getElementById('cd-contact'),sent=false;if(!f)return;f.addEventListener('submit',function(){sent=true;document.getElementById('cd-contact-lang').value=(document.documentElement.lang==='fr')?'Français':'English';var b=document.getElementById('cd-contact-send');b.disabled=true;b.textContent=(document.documentElement.lang==='fr')?'Envoi…':'Sending…';});document.querySelector('iframe[name="cd-contact-frame"]').addEventListener('load',function(){if(!sent)return;sent=false;document.getElementById('cd-contact-ok').style.display='block';f.reset();var b=document.getElementById('cd-contact-send');b.disabled=false;b.textContent=(document.documentElement.lang==='fr')?'Envoyer':'Send';});})();
+</script>
 </div></section>
 <footer><div class="wrap">
   <div class="foot">
